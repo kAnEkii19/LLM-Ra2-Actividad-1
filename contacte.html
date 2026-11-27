@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacte - El Club de la Lluita</title>
+</head>
+<body>
+    <header>
+        <h1>El Club de la Lluita</h1>
+        <p>No ens truquis. Nosaltres no et trucarem.</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Inici</a></li>
+            <li><a href="informacio.html">Informació i Regles</a></li>
+            <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section>
+            <h2>On ens amaguem?</h2>
+         
+            <address>
+                Casa del Carrer Paper<br>
+                537 Paper Street<br>
+                Bradford, Estat Desconegut 19808<br>
+                Demaneu per en Tyler.
+            </address>
+        </section>
+
+        <section>
+            <h2>Sol·licitud d'admissió</h2>
+            <p>Si estàs disposat a esperar fora del porxo durant tres dies i tres nits sense menjar ni refugi, omple això. I prepara't per ser insultat.</p>
+            
+            <form action="#" method="POST">
+                <div>
+                    <label for="nom">Nom (recorda: en el Projecte Mayhem no tenim noms):</label><br>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Correu electrònic corporatiu a destruir:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <br>
+                <div>
+                    <label for="motiu">Motiu del contacte:</label><br>
+                    <select id="motiu" name="motiu">
+                        <option value="unir">Vull ser un "mico espacial" (recluta)</option>
+                        <option value="sabo">Fer una comanda a Paper Street Soap Co.</option>
+                        <option value="queixa">Vull queixar-me del soroll al soterrani (mala idea)</option>
+                        <option value="altres">Altres assumptes inútils</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label for="missatge">La teva excusa patètica de missatge:</label><br>
+                    <textarea id="missatge" name="missatge" rows="5" cols="40" required></textarea>
+                </div>
+                <br>
+                <div>
+                    <input type="checkbox" id="condicions" name="condicions" required>
+                    <label for="condicions">Accepto que si avui és la meva primera nit, he de lluitar.</label>
+                </div>
+                <br>
+                <div>
+                    <button type="submit">Enviar al no-res</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 1999 El Club de la Lluita. No som els vostres pantalons texans.</p>
+    </footer>
+</body>
+</html>
